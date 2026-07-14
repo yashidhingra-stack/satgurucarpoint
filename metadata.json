@@ -1,0 +1,8 @@
+{
+  "name": "Satguru Car Point",
+  "description": "Trusted Pre-Owned Car Dealer in Mohali",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

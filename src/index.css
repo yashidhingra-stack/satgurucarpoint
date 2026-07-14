@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-100 text-[13px] text-slate-900;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+@layer components {
+  .card-title {
+    @apply font-bold uppercase text-[11px] tracking-wider text-slate-500 mb-3 flex items-center gap-2;
+  }
+  .card-title::before {
+    content: '';
+    @apply block w-[3px] h-[12px] bg-orange-500;
+  }
+  .accent-text {
+    @apply text-orange-500;
+  }
+  .dense-section {
+    @apply bg-white p-4 md:p-5;
+  }
+}
