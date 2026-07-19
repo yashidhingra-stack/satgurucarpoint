@@ -43,10 +43,18 @@ export default function Footer() {
             <div className="card-title">Contact Info</div>
             <div className="space-y-2 text-[11px] text-slate-600 leading-relaxed">
               <div>
-                <strong className="text-slate-900">Phone:</strong> +91 85570 90400
+                <strong className="text-slate-900">Phone: </strong>
+                <a href="tel:+918557090400" className="hover:text-orange-500 transition-colors">+91 85570 90400</a>
               </div>
               <div>
-                <strong className="text-slate-900">Email:</strong> info@satgurucarpoint.com
+                <strong className="text-slate-900">Email: </strong>
+                <a href="mailto:info@satgurucarpoint.in" className="hover:text-orange-500 transition-colors">info@satgurucarpoint.in</a>
+              </div>
+              <div>
+                <strong className="text-slate-900">Website: </strong>
+                <a href="https://satgurucarpoint.in" target="_blank" rel="noopener noreferrer" className="hover:text-orange-500 transition-colors font-bold text-orange-600">
+                  www.satgurucarpoint.in
+                </a>
               </div>
             </div>
           </div>
